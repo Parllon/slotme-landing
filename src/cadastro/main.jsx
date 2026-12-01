@@ -1,5 +1,6 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
+import { MotionConfig } from "motion/react";
 import { Cadastro } from "../components/cadastro/Cadastro/Cadastro";
 import "../styles/theme.css";
 import { trackLpEvent } from "../lib/track";
@@ -9,7 +10,9 @@ capturarOrigem();
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <Cadastro />
+    <MotionConfig reducedMotion="user">
+      <Cadastro />
+    </MotionConfig>
   </StrictMode>
 );
 

@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+/* Fontes (Sora + Inter) são carregadas por <link> no <head> de cada página HTML: um @import aqui só seria descoberto depois do CSS. */
 
 /* =========================================================
    TOKENS GLOBAIS — SlotMe (navy + coral, handoff 2026-07)
@@ -12,11 +12,13 @@
   --surface: #edf1f8;         /* azul-gelo — seções alternadas / cards tingidos */
   --surface-2: #e2e8f3;       /* azul-gelo mais fundo — superfícies elevadas */
   --foreground: #1c3552;      /* navy */
-  --muted-foreground: #66738c;
-  --primary: #f2717f;         /* coral — cor de ação/CTA */
-  --primary-600: #c94a5c;     /* coral escuro — texto de chips/eyebrows */
+  --muted-foreground: #5a667e; /* 5,4:1 no fundo, 4,7:1 em surface-2 */
+  --primary: #f2717f;         /* coral — preenchimento de ação/CTA (não usar como cor de texto sobre claro) */
+  --primary-600: #b23a4d;     /* coral escuro — texto coral sobre claro (5,4:1 no fundo, 5,1:1 em surface) */
   --primary-700: #a83349;
-  --primary-foreground: #f5f7fb;
+  --primary-foreground: #16283f; /* texto sobre preenchimento coral: 5,3:1 */
+  --whatsapp: #25d366;
+  --whatsapp-foreground: #072b16; /* texto/ícone sobre o verde do WhatsApp: 7,8:1 */
   --accent: #9fb8dc;          /* azul claro, badges pontuais */
   --dark: #16283f;            /* navy escuro — footer, CTA final */
   --border: rgba(28, 53, 82, 0.10);
@@ -78,6 +80,10 @@
 .section { padding-block: clamp(4rem, 8vw, 6rem); position: relative; }
 .section--surface { background-color: var(--surface); }
 
+/* Movimento reduzido: tira o que se move (deslocamentos, giros, rolagem suave) e mantém
+   as trocas de cor/opacidade que dão retorno ao clique. O motion/react respeita a
+   preferência via <MotionConfig reducedMotion="user"> em cada main.jsx. */
 @media (prefers-reduced-motion: reduce) {
-  * { animation-duration: .001ms !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+  html { scroll-behavior: auto; }
+  .btn:hover, .floating-wpp:hover, .floating-ig:hover, .clients__card:hover { transform: none; }
 }

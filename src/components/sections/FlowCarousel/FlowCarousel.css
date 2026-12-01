@@ -3,21 +3,27 @@
 .flow-carousel__stage > div { cursor: grab; }
 .flow-carousel__stage > div:active { cursor: grabbing; }
 
-.flow-carousel__controls { display: flex; align-items: center; gap: .75rem; }
+.flow-carousel__controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .5rem; }
 .flow-carousel__nav {
-  width: 32px; height: 32px; border-radius: 50%;
-  background: rgba(28, 53, 82, .06); border: none; color: var(--foreground);
+  width: 44px; height: 44px; border-radius: 50%;
+  background: rgba(28, 53, 82, .08); border: none; color: var(--foreground);
   display: flex; align-items: center; justify-content: center; cursor: pointer;
   transition: background-color .2s ease;
 }
-.flow-carousel__nav:hover { background: rgba(28, 53, 82, .14); }
+.flow-carousel__nav:hover { background: rgba(28, 53, 82, .16); }
 
-.flow-carousel__dots { display: flex; gap: .4rem; }
+.flow-carousel__dots { display: flex; }
+/* Área de toque de 32px; o ponto visível (8px) é o ::before. */
 .flow-carousel__dot {
-  width: 8px; height: 8px; border-radius: 50%; background: rgba(28, 53, 82, .18); border: none; cursor: pointer;
-  transition: background-color .2s ease, transform .2s ease; padding: 0;
+  width: 32px; height: 32px; padding: 0; border: none; background: none; cursor: pointer;
+  display: grid; place-items: center;
 }
-.flow-carousel__dot.is-active { background: var(--primary); transform: scale(1.3); }
+.flow-carousel__dot::before {
+  content: ""; width: 8px; height: 8px; border-radius: 50%; background: rgba(28, 53, 82, .3);
+  transition: background-color .2s ease, transform .2s ease;
+}
+.flow-carousel__dot:hover::before { background: rgba(28, 53, 82, .55); }
+.flow-carousel__dot.is-active::before { background: var(--primary-600); transform: scale(1.35); }
 
 .flow-carousel__caption { text-align: center; min-height: 3.2rem; }
 .flow-carousel__step {

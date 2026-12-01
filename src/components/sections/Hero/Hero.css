@@ -1,7 +1,7 @@
 .hero {
   position: relative; overflow: hidden;
   min-height: 100vh; display: flex; align-items: center;
-  padding-block: clamp(7rem, 12vw, 8.5rem) clamp(3.5rem, 6vw, 5rem);
+  padding-block: clamp(6.5rem, 10vw, 7.25rem) clamp(3.5rem, 6vw, 5rem);
 }
 .hero__bg {
   position: absolute; inset: 0; pointer-events: none;
@@ -17,8 +17,8 @@
   padding: .4rem .9rem; border-radius: 999px;
   margin-bottom: 1.25rem;
 }
-.hero__title { font-size: clamp(2.3rem, 1.6rem + 2.8vw, 3.75rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.1; }
-.hero__title-accent { color: var(--primary); }
+.hero__title { font-size: clamp(2.3rem, 1.5rem + 2.5vw, 3.4rem); text-wrap: balance; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; }
+.hero__title-accent { color: var(--primary-600); }
 .hero__subtitle {
   margin: 1.25rem 0 0; color: var(--muted-foreground);
   font-size: clamp(1.05rem, .95rem + .35vw, 1.2rem); max-width: 52ch; line-height: 1.6;
@@ -31,8 +31,9 @@
   .hero__grid { grid-template-columns: 1.1fr auto; gap: 4rem; }
 }
 @media (max-width: 959px) {
-  .hero__carousel-col { order: -1; }
-  .hero__grid { text-align: center; }
+  /* Texto primeiro: título e CTAs ficam na primeira tela; o mockup vem logo abaixo. */
+  .hero { min-height: auto; align-items: flex-start; }
+  .hero__grid { text-align: center; gap: 2.5rem; }
   .hero__actions, .hero__note { justify-content: center; }
   .hero__subtitle { margin-inline: auto; }
 }

@@ -62,15 +62,15 @@ export function Contact() {
         <form className="cta-final__form" onSubmit={handleSubmit}>
           <input
             type="text" name="nome" value={form.nome} onChange={handleChange}
-            placeholder="Seu nome" aria-label="Seu nome" className="cta-final__input" required
+            placeholder="Seu nome" aria-label="Seu nome" autoComplete="name" className="cta-final__input" required
           />
           <input
             type="text" name="salao" value={form.salao} onChange={handleChange}
-            placeholder="Nome do salão ou barbearia" aria-label="Nome do salão ou barbearia" className="cta-final__input" required
+            placeholder="Nome do salão ou barbearia" aria-label="Nome do salão ou barbearia" autoComplete="organization" className="cta-final__input" required
           />
           <input
             type="tel" name="telefone" value={form.telefone} onChange={handleChange}
-            placeholder="Telefone — (21) 9XXXX-XXXX" aria-label="Telefone" className="cta-final__input" required
+            placeholder="Telefone — (21) 9XXXX-XXXX" aria-label="Telefone" autoComplete="tel" inputMode="tel" className="cta-final__input" required
           />
           <button type="submit" className="cta-final__btn" disabled={submitting}>
             {submitting ? "Enviando..." : "Quero receber contato"}

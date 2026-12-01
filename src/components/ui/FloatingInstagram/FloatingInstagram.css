@@ -15,7 +15,9 @@
   padding: .5rem .85rem; border-radius: var(--radius-sm); font-size: .82rem; font-weight: 600;
   white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .2s ease;
 }
-.floating-ig:hover .floating-ig__tooltip { opacity: 1; }
+.floating-ig:hover .floating-ig__tooltip,
+.floating-ig:focus-visible .floating-ig__tooltip { opacity: 1; }
 @media (max-width: 640px) {
-  .floating-ig__tooltip { display: none; }
+  /* No celular só o WhatsApp flutua (o Instagram está no rodapé) para não cobrir o conteúdo. */
+  .floating-ig { display: none; }
 }

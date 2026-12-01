@@ -10,7 +10,7 @@
 .sucesso__passos span:last-child strong { color: var(--foreground); font-size: .95rem; }
 .sucesso__num {
   flex-shrink: 0; width: 1.9rem; height: 1.9rem; border-radius: 99px; display: grid; place-items: center;
-  font-weight: 700; color: #fff; background: var(--primary);
+  font-weight: 700; color: var(--primary-foreground); background: var(--primary);
 }
 .sucesso .btn { margin-top: .5rem; }
 .sucesso__voltar { font-weight: 600; color: var(--muted-foreground); text-decoration: underline; padding: .5rem; }

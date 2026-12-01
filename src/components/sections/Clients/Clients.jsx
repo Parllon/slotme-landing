@@ -26,7 +26,7 @@ export function Clients() {
                   className="clients__img-wrap"
                   onClick={() => trackLpEvent("lp_clicou_cliente")}
                 >
-                  <img src={c.image} alt={`Página de agendamento de ${c.name}`} className="clients__img" />
+                  <img src={c.image} alt={`Página de agendamento de ${c.name}`} className="clients__img" loading="lazy" decoding="async" />
                   <span className="clients__img-overlay" aria-hidden="true" />
                 </a>
                 <div className="clients__body">

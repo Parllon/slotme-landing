@@ -22,12 +22,12 @@
 .pricing-card__list li { display: flex; align-items: flex-start; gap: .6rem; font-size: .92rem; }
 .pricing-card__list svg { color: var(--foreground); margin-top: .2rem; flex-shrink: 0; }
 
-/* Card em destaque: fundo coral, conteúdo claro */
+/* Card em destaque: fundo coral, conteúdo em navy escuro (texto claro sobre coral não passa de 2,6:1) */
 .pricing-card--featured .pricing-card__name,
-.pricing-card--featured .pricing-card__value { color: #f5f7fb; }
-.pricing-card--featured .pricing-card__cycle { color: rgba(255, 255, 255, .6); }
-.pricing-card--featured .pricing-card__list li { color: rgba(255, 255, 255, .9); }
-.pricing-card--featured .pricing-card__list svg { color: var(--accent); }
+.pricing-card--featured .pricing-card__value,
+.pricing-card--featured .pricing-card__list li,
+.pricing-card--featured .pricing-card__list svg { color: var(--primary-foreground); }
+.pricing-card--featured .pricing-card__cycle { color: rgba(22, 40, 63, .88); }
 .pricing-card--featured .btn--primary {
-  background: #f5f7fb; color: var(--foreground); box-shadow: none;
+  background: var(--background); color: var(--foreground); box-shadow: none;
 }

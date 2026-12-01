@@ -18,7 +18,7 @@
 .etapa-visual__selo {
   position: absolute; top: -.6rem; left: .75rem; z-index: 1;
   font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em;
-  color: #fff; background: var(--primary); border-radius: 99px; padding: .18rem .5rem;
+  color: var(--primary-foreground); background: var(--primary); border-radius: 99px; padding: .18rem .5rem;
 }
 .etapa-visual__auto { justify-content: center; align-items: flex-start; min-height: 9rem; background: var(--surface); border-style: dashed; padding: 1rem; }
 .etapa-visual__auto > svg { color: var(--primary); }

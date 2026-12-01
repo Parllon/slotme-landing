@@ -45,7 +45,7 @@
 .revisao__erro-envio p { margin: 0 0 .6rem; font-weight: 600; font-size: .92rem; color: var(--cad-erro); }
 .revisao__erro-envio a {
   display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; padding: .5rem 1rem;
-  font-weight: 700; font-size: .9rem; border-radius: 99px; background: #25d366; color: #fff;
+  font-weight: 700; font-size: .9rem; border-radius: 99px; background: var(--whatsapp); color: var(--whatsapp-foreground);
 }
 
 .revisao__cor { display: inline-flex; align-items: center; gap: .4rem; font-variant-numeric: tabular-nums; }

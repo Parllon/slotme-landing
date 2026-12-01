@@ -10,7 +10,7 @@ export function BrowserFrame({ src, alt, url, className = "" }) {
         {url && <span className="browser-frame__url">{url}</span>}
       </div>
       <div className="browser-frame__screen">
-        <img src={src} alt={alt} className="browser-frame__img" />
+        <img src={src} alt={alt} className="browser-frame__img" loading="lazy" decoding="async" />
       </div>
     </div>
   );

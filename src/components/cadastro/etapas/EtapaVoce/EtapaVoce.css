@@ -5,7 +5,7 @@
 }
 .etapa-voce__selo {
   align-self: flex-start; font-family: var(--font-heading); font-weight: 700; font-size: 1.05rem;
-  color: #fff; background: var(--primary); padding: .3rem .8rem; border-radius: 99px;
+  color: var(--primary-foreground); background: var(--primary); padding: .3rem .8rem; border-radius: 99px;
 }
 .etapa-voce__destaques { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
 .etapa-voce__destaques li { display: flex; align-items: center; gap: .35rem; font-size: .9rem; font-weight: 600; }

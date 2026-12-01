@@ -37,24 +37,28 @@ node scripts/capture-flow.mjs
 ```
 
 ## Tema
-Fundo chumbo quase preto `#0e1013`, texto claro, destaque violeta `#6c5ce7` (proposital
-diferente do tema de qualquer cliente — o SlotMe vende a ferramenta, não uma
-identidade de salão específica). Títulos em Sora, corpo em Inter.
+Tema claro: fundo off-white azulado `#f5f7fb`, texto navy `#1c3552`, ação em coral
+`#f2717f` (proposital diferente do tema de qualquer cliente — o SlotMe vende a ferramenta,
+não uma identidade de salão específica). Títulos em Sora, corpo em Inter, carregadas por
+`<link>` no `<head>` de cada página HTML (não por `@import` no CSS).
+
+Regras de cor que mantêm o contraste (WCAG AA):
+- Coral `--primary` só como **preenchimento** (botões, badges, barras). Texto sobre ele usa
+  `--primary-foreground` (navy escuro), nunca branco.
+- Texto coral sobre fundo claro usa `--primary-600`, nunca `--primary`.
+- Verde do WhatsApp: `--whatsapp` com `--whatsapp-foreground` (texto escuro).
 
 ## Personalizar
 - Textos, planos, FAQ e links: `src/data/content.js`.
-- WhatsApp: `whatsapp.phone` / `whatsapp.message` no `content.js` (placeholder
-  `55XXXXXXXXXXX` — trocar pelo número comercial real).
-- CNPJ: `footerData.cnpj` no `content.js`.
+- WhatsApp: `whatsapp.phone` / `whatsapp.message` no `content.js`.
+- Instagram: `instagram` no `content.js` (botão flutuante no desktop, link no rodapé).
 - Métricas: copiar `.env.local.example` para `.env.local` e preencher
   `VITE_METRICS_TOKEN` real.
 - Cores/fontes: variáveis em `src/styles/theme.css`.
 
-## Placeholders pendentes
-- Número de WhatsApp (`55XXXXXXXXXXX`)
-- `[CNPJ — preencher]` no rodapé
-- `public/og-image.jpg` (1200×630, ainda não gerada)
+## Pendências
 - `VITE_METRICS_TOKEN` real em `.env.local`
+- CNPJ e e-mail do controlador na política de privacidade (ver seção abaixo)
 
 ## Cadastro do teste grátis (`/cadastro/`)
 Segunda página do site (Vite multi-página: `cadastro/index.html`). Fluxo em 7 etapas:
